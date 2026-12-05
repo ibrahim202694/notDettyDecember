@@ -1,4 +1,3 @@
-// Function to print Fibonacci numbers up to 100
 function printFibonacci(limit) {
 
     let first = 0;
@@ -12,5 +11,4 @@ function printFibonacci(limit) {
     }
 }
 
-// Main program
 printFibonacci(100);

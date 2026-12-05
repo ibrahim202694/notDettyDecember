@@ -1,6 +1,5 @@
 public class Fibonacci {
 
-    // Function to print Fibonacci numbers up to 100
     public static void printFibonacci(int limit) {
         int first = 0;
         int second = 1;
@@ -13,7 +12,6 @@ public class Fibonacci {
             second = next;
         }
     }
-    // Main method
     public static void main(String[] args) {
 
         printFibonacci(100);

@@ -1,7 +1,5 @@
 import java.util.Scanner;
-public class CountLongWords {
-
-    // Function to count words longer than 5 letters
+public class CountLongWords;
     public static int countWords(String sentence) {
         String[] words = sentence.split("\\s+");
         int count = 0;
